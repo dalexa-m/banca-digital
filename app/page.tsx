@@ -24,7 +24,7 @@ const accounts: Account[] = [
 
 export default function Home() {
   return (
-    <main className="p-6">
+    <main className="min-h-screen bg-gray-100 p-6">
       <div className="max-w-5xl mx-auto">
 
         <h1 className="mb-6 text-3xl font-bold text-gray-800">

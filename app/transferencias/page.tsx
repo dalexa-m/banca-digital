@@ -51,7 +51,7 @@ export default function Transferencias() {
   };
 
   return (
-    <main className="p-6">
+    <main className="min-h-screen bg-gray-100 p-6">
       <div className="max-w-md mx-auto bg-white p-6 rounded-2xl shadow-md">
 
         <h1 className="text-2xl font-bold mb-4">

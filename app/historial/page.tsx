@@ -42,15 +42,12 @@ export default function Historial() {
   return (
     <main className="min-h-screen bg-gray-100 p-6">
       <div className="max-w-md mx-auto">
+
         <h1 className="text-3xl font-bold mb-6 text-gray-800">
           Historial de Movimientos
         </h1>
 
-        {/* Filtros */}
         <div className="bg-white p-4 rounded-xl shadow mb-6">
-          <p className="text-sm text-gray-500 mb-2">
-            Filtrar por fecha
-          </p>
           <div className="flex gap-2">
             <input
               type="date"
@@ -65,7 +62,6 @@ export default function Historial() {
           </div>
         </div>
 
-        {/* Lista */}
         <div className="space-y-3">
           {filtered.map((t) => (
             <div
@@ -87,6 +83,7 @@ export default function Historial() {
             </div>
           ))}
         </div>
+
       </div>
     </main>
   );
